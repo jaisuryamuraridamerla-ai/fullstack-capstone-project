@@ -132,3 +132,6 @@ dist
 .pnp.*
 
 .env
+giftlink-backend/.env
+giftlink-frontend/.env
+giftlink-frontend/src/.env
