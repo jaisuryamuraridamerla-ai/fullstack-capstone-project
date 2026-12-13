@@ -140,9 +140,7 @@ router.put('/update', async (req, res) => {
             { returnDocument: 'after' }
         );
 
-        const userId = (updatedUser && updatedUser._id)
-            ? updatedUser._id.toString()
-            : existingUser._id.toString();
+        const userId = (updatedUser && updatedUser._id) ? updatedUser._id.toString() : existingUser._id.toString();
 
         // Create JWT authentication with user._id as payload using secret key from .env
         const payload = {
